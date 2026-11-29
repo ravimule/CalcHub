@@ -1,4 +1,3 @@
-/opt/homebrew/Library/Homebrew/cmd/shellenv.sh: line 18: /bin/ps: Operation not permitted
 # Numa
 
 Numa is a client-side calculator workbench with 213 calculators across loans, investing, Indian taxation, salary, savings, vehicles, health, dates, mathematics, conversions, property, business, everyday life, education and developer utilities.

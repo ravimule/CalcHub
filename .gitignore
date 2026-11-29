@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.ssr/
+.playwright/
+playwright-report/
+test-results/
+.DS_Store
