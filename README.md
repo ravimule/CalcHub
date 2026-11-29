@@ -49,6 +49,14 @@ https://ravimule.github.io/CalcHub/
 
 No repository secrets are required.
 
+The repository also commits a branch-compatible production entry point and assets. This supports repositories configured with **Deploy from a branch → main → /(root)**. Refresh these files after source changes with:
+
+```bash
+npm run export:branch
+```
+
+`index.template.html` remains the Vite source document. The export command places the compiled document at `index.html`.
+
 ## Custom domain
 
 Set the custom domain in the repository’s Pages settings and configure DNS as documented by GitHub. Then update `origin` and `basePath` in `src/config/site.ts`. Build with root-relative assets:

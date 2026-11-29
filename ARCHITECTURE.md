@@ -24,6 +24,8 @@ The production build has three stages:
 
 This produces clean, refresh-safe paths for GitHub Pages without hash routing.
 
+`npm run export:branch` additionally copies the compiled entry page, assets and 404 fallback into the repository root. This compatibility export supports GitHub Pages repositories configured to deploy directly from the main branch. `index.template.html` is restored automatically before development and production builds.
+
 ## Configuration
 
 - `src/config/site.ts` centralizes the name, repository, production origin and base path.
